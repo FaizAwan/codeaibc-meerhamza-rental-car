@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Customer – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html" class="active"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Add Customer</h1><p>Create a new renter profile.</p></div>
+        <a href="customers.html" class="btn btn-light">← Back to customers</a>
+      </div>
+
+      <section class="glass section">
+        <form class="form-grid" action="customers.html" method="get">
+          <div class="field"><label for="cu-first">First name</label><input id="cu-first" placeholder="Maya"></div>
+          <div class="field"><label for="cu-last">Last name</label><input id="cu-last" placeholder="Allen"></div>
+          <div class="field"><label for="cu-email">Email</label><input id="cu-email" type="email" placeholder="maya@mail.com"></div>
+          <div class="field"><label for="cu-phone">Phone</label><input id="cu-phone" placeholder="+1 555 0000"></div>
+          <div class="field"><label for="cu-lic">Driving license no.</label><input id="cu-lic" placeholder="DL-00000"></div>
+          <div class="field"><label for="cu-dob">Date of birth</label><input id="cu-dob" type="date"></div>
+          <div class="field full"><label for="cu-addr">Address</label><textarea id="cu-addr" rows="3" placeholder="Street, city, country"></textarea></div>
+          <div class="form-actions full">
+            <a href="customers.html" class="btn btn-light">Cancel</a>
+            <button type="submit" class="btn btn-sky">Save customer</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

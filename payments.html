@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html" class="active"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Payments</h1><p>Payment history, charges and status.</p></div>
+        <a href="reports.html" class="btn btn-sky">Export report</a>
+      </div>
+
+      <section class="grid grid-3" style="margin-top:0;">
+        <div class="glass stat"><div class="icon-bubble">💵</div><div class="label">Collected this month</div><div class="value">$72,180</div><div class="trend">▲ 14%</div></div>
+        <div class="glass stat"><div class="icon-bubble">⏳</div><div class="label">Pending</div><div class="value">$4,260</div><div class="trend" style="color:var(--warn)">7 invoices</div></div>
+        <div class="glass stat"><div class="icon-bubble">↺</div><div class="label">Refunded</div><div class="value">$1,140</div><div class="trend" style="color:var(--danger)">3 refunds</div></div>
+      </section>
+
+      <section class="glass section">
+        <div class="section-head"><h2>Payment history</h2><span class="badge lav">June 2025</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Txn ID</th><th>Customer</th><th>Booking</th><th>Method</th><th>Amount</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>TX-88201</td><td>Maya Allen</td><td>#BK-1042</td><td>Credit card</td><td>$450</td><td><span class="badge ok">Paid</span></td></tr>
+              <tr><td>TX-88200</td><td>James Ross</td><td>#BK-1041</td><td>Bank transfer</td><td>$1,000</td><td><span class="badge info">Authorised</span></td></tr>
+              <tr><td>TX-88199</td><td>Lena Kim</td><td>#BK-1040</td><td>Cash</td><td>$260</td><td><span class="badge warn">Pending</span></td></tr>
+              <tr><td>TX-88194</td><td>Omar Diaz</td><td>#BK-1039</td><td>Credit card</td><td>$720</td><td><span class="badge ok">Paid</span></td></tr>
+              <tr><td>TX-88190</td><td>Maya Allen</td><td>#BK-1028</td><td>Credit card</td><td>$-120</td><td><span class="badge danger">Refunded</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid grid-2" style="margin-top:26px;">
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Rental charges</h2></div>
+          <p>Base rental: <strong>$3,840</strong></p><div style="height:10px"></div>
+          <p>Insurance: <strong>$620</strong></p><div style="height:10px"></div>
+          <p>Late fees: <strong>$90</strong></p><div style="height:10px"></div>
+          <p>Taxes: <strong>$510</strong></p>
+        </div>
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Payment status</h2></div>
+          <div class="progress" style="margin-bottom:8px;"><div style="width:82%"></div></div><small>82% collected</small>
+          <div style="height:18px"></div>
+          <div class="progress"><div style="width:18%;background:linear-gradient(90deg,var(--warn),#e89a2b)"></div></div><small>18% outstanding</small>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

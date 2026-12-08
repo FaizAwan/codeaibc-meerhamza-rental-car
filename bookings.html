@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookings – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html" class="active"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Bookings</h1><p>Track every reservation in one place.</p></div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <div class="search"><span>🔍</span><input placeholder="Search booking ID or customer..."></div>
+          <a href="bookings-new.html" class="btn btn-sky">＋ New booking</a>
+        </div>
+      </div>
+
+      <section class="glass section" style="margin-top:0;">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Booking ID</th><th>Customer</th><th>Car</th><th>Dates</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td>#BK-1042</td><td>Maya Allen</td><td>Tesla Model 3</td><td>12–15 Jun</td><td>$450</td><td><span class="badge ok">Active</span></td><td><a href="booking-details.html" class="btn btn-sm btn-light">View</a> <a href="booking-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="booking-cancel.html" class="btn btn-sm btn-danger">Cancel</a></td></tr>
+              <tr><td>#BK-1041</td><td>James Ross</td><td>BMW X5</td><td>13–18 Jun</td><td>$1,000</td><td><span class="badge info">Confirmed</span></td><td><a href="booking-details.html" class="btn btn-sm btn-light">View</a> <a href="booking-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="booking-cancel.html" class="btn btn-sm btn-danger">Cancel</a></td></tr>
+              <tr><td>#BK-1040</td><td>Lena Kim</td><td>Audi A4</td><td>14–16 Jun</td><td>$260</td><td><span class="badge warn">Pending</span></td><td><a href="booking-details.html" class="btn btn-sm btn-light">View</a> <a href="booking-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="booking-cancel.html" class="btn btn-sm btn-danger">Cancel</a></td></tr>
+              <tr><td>#BK-1039</td><td>Omar Diaz</td><td>Mercedes C-Class</td><td>10–14 Jun</td><td>$720</td><td><span class="badge lav">Returned</span></td><td><a href="booking-details.html" class="btn btn-sm btn-light">View</a> <a href="booking-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="booking-cancel.html" class="btn btn-sm btn-danger">Cancel</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

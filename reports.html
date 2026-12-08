@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html" class="active"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Reports</h1><p>Daily and monthly performance, ready to print.</p></div>
+        <button class="btn btn-sky" onclick="window.print()">🖨 Print report</button>
+      </div>
+
+      <section class="glass section" style="margin-top:0;">
+        <div class="section-head"><h2>Daily revenue — June week 2</h2><span class="badge lav">Auto-generated</span></div>
+        <div class="bars">
+          <div class="bar-col"><div class="bar" style="height:55%"></div><small>Mon $8.2K</small></div>
+          <div class="bar-col"><div class="bar lav" style="height:72%"></div><small>Tue $10.6K</small></div>
+          <div class="bar-col"><div class="bar" style="height:48%"></div><small>Wed $7.1K</small></div>
+          <div class="bar-col"><div class="bar lav" style="height:88%"></div><small>Thu $12.9K</small></div>
+          <div class="bar-col"><div class="bar" style="height:64%"></div><small>Fri $9.4K</small></div>
+          <div class="bar-col"><div class="bar lav" style="height:95%"></div><small>Sat $14.0K</small></div>
+          <div class="bar-col"><div class="bar" style="height:78%"></div><small>Sun $11.5K</small></div>
+        </div>
+      </section>
+
+      <section class="grid grid-2" style="margin-top:26px;">
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Monthly revenue</h2></div>
+          <table>
+            <thead><tr><th>Month</th><th>Bookings</th><th>Revenue</th></tr></thead>
+            <tbody>
+              <tr><td>January</td><td>182</td><td>$58,200</td></tr>
+              <tr><td>February</td><td>164</td><td>$52,900</td></tr>
+              <tr><td>March</td><td>210</td><td>$68,400</td></tr>
+              <tr><td>April</td><td>238</td><td>$76,100</td></tr>
+              <tr><td>May</td><td>256</td><td>$81,600</td></tr>
+              <tr><td>June</td><td>221</td><td>$86,400</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Booking report</h2></div>
+          <p>Completed: <strong>612</strong></p><div style="height:10px"></div>
+          <p>Active: <strong>41</strong></p><div style="height:10px"></div>
+          <p>Cancelled: <strong>23</strong></p><div style="height:10px"></div>
+          <p>Average rental length: <strong>3.4 days</strong></p><div style="height:14px"></div>
+          <div class="progress"><div style="width:91%"></div></div><small>91% on-time returns</small>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

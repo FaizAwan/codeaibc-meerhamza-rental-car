@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="active"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title">
+          <h1>Good morning, Ava 👋</h1>
+          <p>Here's what's happening with your fleet today.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:center;">
+          <div class="search"><span>🔍</span><input placeholder="Search anything..."></div>
+          <div class="avatar">AV</div>
+        </div>
+      </div>
+
+      <section class="grid grid-4">
+        <div class="glass stat"><div class="icon-bubble">🚗</div><div class="label">Total Cars</div><div class="value">128</div><div class="trend">▲ 6 new this month</div></div>
+        <div class="glass stat"><div class="icon-bubble">✅</div><div class="label">Available Cars</div><div class="value">74</div><div class="trend">▲ 12% vs last week</div></div>
+        <div class="glass stat"><div class="icon-bubble">🔑</div><div class="label">Rented Cars</div><div class="value">54</div><div class="trend">▲ 8 active today</div></div>
+        <div class="glass stat"><div class="icon-bubble">👥</div><div class="label">Total Customers</div><div class="value">1,482</div><div class="trend">▲ 38 this week</div></div>
+        <div class="glass stat"><div class="icon-bubble">📅</div><div class="label">Active Bookings</div><div class="value">41</div><div class="trend">▲ 5 pending pickup</div></div>
+        <div class="glass stat"><div class="icon-bubble">💰</div><div class="label">Total Revenue</div><div class="value">$86.4K</div><div class="trend">▲ 18% this month</div></div>
+      </section>
+
+      <section class="grid" style="grid-template-columns: 1.6fr 1fr; margin-top:26px;">
+        <div class="glass section">
+          <div class="section-head"><h2>Revenue overview</h2><span class="badge lav">Last 7 days</span></div>
+          <div class="bars">
+            <div class="bar-col"><div class="bar" style="height:55%"></div><small>Mon</small></div>
+            <div class="bar-col"><div class="bar lav" style="height:72%"></div><small>Tue</small></div>
+            <div class="bar-col"><div class="bar" style="height:48%"></div><small>Wed</small></div>
+            <div class="bar-col"><div class="bar lav" style="height:88%"></div><small>Thu</small></div>
+            <div class="bar-col"><div class="bar" style="height:64%"></div><small>Fri</small></div>
+            <div class="bar-col"><div class="bar lav" style="height:95%"></div><small>Sat</small></div>
+            <div class="bar-col"><div class="bar" style="height:78%"></div><small>Sun</small></div>
+          </div>
+        </div>
+
+        <div class="glass section">
+          <div class="section-head"><h2>Car availability</h2></div>
+          <div class="donut"><div class="donut-inner"><div><strong>128</strong><small>Total fleet</small></div></div></div>
+          <div class="legend">
+            <div><span style="background:var(--sky-deep)"></span>Available — 58%</div>
+            <div><span style="background:var(--lavender-2)"></span>Rented — 24%</div>
+            <div><span style="background:var(--warn)"></span>Maintenance — 18%</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass section">
+        <div class="section-head"><h2>Recent bookings</h2><a href="bookings.html" class="btn btn-sm">View all</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Customer</th><th>Car</th><th>Pickup</th><th>Days</th><th>Amount</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><div class="user-cell"><div class="mini-avatar">MA</div>Maya Allen</div></td><td>Tesla Model 3</td><td>12 Jun 2025</td><td>3</td><td>$450</td><td><span class="badge ok">Active</span></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">JR</div>James Ross</div></td><td>BMW X5</td><td>13 Jun 2025</td><td>5</td><td>$1,000</td><td><span class="badge info">Confirmed</span></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">LK</div>Lena Kim</div></td><td>Audi A4</td><td>14 Jun 2025</td><td>2</td><td>$260</td><td><span class="badge warn">Pending</span></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">OD</div>Omar Diaz</div></td><td>Mercedes C-Class</td><td>10 Jun 2025</td><td>4</td><td>$720</td><td><span class="badge lav">Returned</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid grid-3" style="margin-top:26px;">
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=600&q=80" alt="Tesla"><div class="shadow-ellipse"></div></div>
+          <h3>Tesla Model 3</h3><div class="meta">Electric · 2024</div>
+          <div class="row"><span class="price">$150 <small>/day</small></span><span class="badge ok">Popular</span></div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80" alt="BMW"><div class="shadow-ellipse"></div></div>
+          <h3>BMW X5</h3><div class="meta">SUV · 2023</div>
+          <div class="row"><span class="price">$200 <small>/day</small></span><span class="badge info">Top rated</span></div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80" alt="Audi"><div class="shadow-ellipse"></div></div>
+          <h3>Audi A4</h3><div class="meta">Sedan · 2024</div>
+          <div class="row"><span class="price">$130 <small>/day</small></span><span class="badge lav">Trending</span></div>
+        </div>
+      </section>
+
+      <section class="glass section">
+        <div class="section-head"><h2>Popular cars</h2></div>
+        <div class="grid grid-2">
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Tesla Model 3</span><strong>86%</strong></div><div class="progress"><div style="width:86%"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>BMW X5</span><strong>72%</strong></div><div class="progress"><div style="width:72%"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Audi A4</span><strong>64%</strong></div><div class="progress"><div style="width:64%"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Mercedes C-Class</span><strong>51%</strong></div><div class="progress"><div style="width:51%"></div></div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customers – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html" class="active"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Customers</h1><p>Manage your renters and their details.</p></div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <div class="search"><span>🔍</span><input placeholder="Search customers..."></div>
+          <a href="customer-add.html" class="btn btn-sky">＋ Add customer</a>
+        </div>
+      </div>
+
+      <section class="glass section" style="margin-top:0;">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Customer</th><th>Phone</th><th>License</th><th>Bookings</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><div class="user-cell"><div class="mini-avatar">MA</div>Maya Allen</div></td><td>+1 555 0182</td><td>DL-99231</td><td>6</td><td><span class="badge ok">Verified</span></td><td><a href="customer-details.html" class="btn btn-sm btn-light">View</a> <a href="customer-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="customer-delete.html" class="btn btn-sm btn-danger">Delete</a></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">JR</div>James Ross</div></td><td>+1 555 0147</td><td>DL-40872</td><td>3</td><td><span class="badge ok">Verified</span></td><td><a href="customer-details.html" class="btn btn-sm btn-light">View</a> <a href="customer-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="customer-delete.html" class="btn btn-sm btn-danger">Delete</a></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">LK</div>Lena Kim</div></td><td>+1 555 0110</td><td>DL-77310</td><td>1</td><td><span class="badge warn">Pending KYC</span></td><td><a href="customer-details.html" class="btn btn-sm btn-light">View</a> <a href="customer-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="customer-delete.html" class="btn btn-sm btn-danger">Delete</a></td></tr>
+              <tr><td><div class="user-cell"><div class="mini-avatar">OD</div>Omar Diaz</div></td><td>+1 555 0199</td><td>DL-18462</td><td>9</td><td><span class="badge ok">Verified</span></td><td><a href="customer-details.html" class="btn btn-sm btn-light">View</a> <a href="customer-edit.html" class="btn btn-sm btn-sky">Edit</a> <a href="customer-delete.html" class="btn btn-sm btn-danger">Delete</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

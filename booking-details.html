@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Details – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html" class="active"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Booking #BK-1042</h1><p>Maya Allen · Tesla Model 3</p></div>
+        <a href="bookings.html" class="btn btn-light">← Back to bookings</a>
+      </div>
+
+      <section class="glass section detail-hero" style="margin-top:0;">
+        <div class="detail-img"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1000&q=80" alt="Tesla"></div>
+        <div>
+          <span class="badge ok">Active</span>
+          <div class="spec-list" style="margin-top:18px;">
+            <div class="spec"><small>Pickup</small><strong>12 Jun 2025, 9:00</strong></div>
+            <div class="spec"><small>Return</small><strong>15 Jun 2025, 18:00</strong></div>
+            <div class="spec"><small>Duration</small><strong>3 days</strong></div>
+            <div class="spec"><small>Total</small><strong>$450</strong></div>
+            <div class="spec"><small>Paid</small><strong>$450</strong></div>
+            <div class="spec"><small>Location</small><strong>Downtown</strong></div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;">
+            <a href="booking-edit.html" class="btn btn-sky">Edit booking</a>
+            <a href="returns.html" class="btn btn-light">Process return</a>
+            <a href="booking-cancel.html" class="btn btn-danger">Cancel</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

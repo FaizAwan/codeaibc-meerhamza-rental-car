@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Car – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html" class="active"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Add New Car</h1><p>Register a new vehicle into your fleet.</p></div>
+        <a href="cars.html" class="btn btn-light">← Back to cars</a>
+      </div>
+
+      <section class="glass section">
+        <form class="form-grid" action="cars.html" method="get">
+          <div class="field"><label for="c-name">Car name</label><input id="c-name" placeholder="e.g. Tesla Model 3"></div>
+          <div class="field"><label for="c-model">Model</label><input id="c-model" placeholder="e.g. Long Range 2024"></div>
+          <div class="field"><label for="c-cat">Category</label>
+            <select id="c-cat"><option>Sedan</option><option>SUV</option><option>Sports</option><option>Electric</option></select></div>
+          <div class="field"><label for="c-price">Price per day ($)</label><input id="c-price" type="number" placeholder="150"></div>
+          <div class="field"><label for="c-plate">Plate number</label><input id="c-plate" placeholder="RW-4821"></div>
+          <div class="field"><label for="c-year">Year</label><input id="c-year" type="number" placeholder="2024"></div>
+          <div class="field"><label for="c-fuel">Fuel type</label>
+            <select id="c-fuel"><option>Petrol</option><option>Diesel</option><option>Electric</option><option>Hybrid</option></select></div>
+          <div class="field"><label for="c-status">Status</label>
+            <select id="c-status"><option>Available</option><option>Rented</option><option>Maintenance</option></select></div>
+          <div class="field full"><label for="c-img">Image URL</label><input id="c-img" placeholder="https://..."></div>
+          <div class="field full"><label for="c-desc">Description</label><textarea id="c-desc" rows="4" placeholder="Describe the car..."></textarea></div>
+          <div class="form-actions full">
+            <a href="cars.html" class="btn btn-light">Cancel</a>
+            <button type="submit" class="btn btn-sky">Save car</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

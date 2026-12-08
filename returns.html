@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Returns – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html" class="active"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Rental Returns</h1><p>Check-in cars and settle final charges.</p></div>
+        <a href="bookings.html" class="btn btn-light">View bookings</a>
+      </div>
+
+      <section class="grid grid-3" style="margin-top:0;">
+        <div class="glass stat"><div class="icon-bubble">📥</div><div class="label">Due today</div><div class="value">6</div><div class="trend">2 late</div></div>
+        <div class="glass stat"><div class="icon-bubble">✅</div><div class="label">Returned this week</div><div class="value">18</div><div class="trend">▲ 4 vs last</div></div>
+        <div class="glass stat"><div class="icon-bubble">🧾</div><div class="label">Late fees collected</div><div class="value">$90</div><div class="trend">3 bookings</div></div>
+      </section>
+
+      <section class="glass section">
+        <div class="section-head"><h2>Return checklist — BMW X5 (#BK-1041)</h2><span class="badge warn">In progress</span></div>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-dot" style="background:var(--ok)"></div><div><strong>Mileage recorded: 42,180 km</strong><small>Within allowance</small></div></div>
+          <div class="tl-item"><div class="tl-dot" style="background:var(--ok)"></div><div><strong>Fuel level: Full</strong><small>No refuel charge</small></div></div>
+          <div class="tl-item"><div class="tl-dot" style="background:var(--warn)"></div><div><strong>Exterior inspection</strong><small>Minor scratch on rear bumper — photos attached</small></div></div>
+          <div class="tl-item"><div class="tl-dot" style="background:var(--lavender-2)"></div><div><strong>Keys returned</strong><small>Awaiting confirmation</small></div></div>
+        </div>
+        <div class="form-actions" style="margin-top:22px;">
+          <a href="booking-details.html" class="btn btn-light">View booking</a>
+          <a href="payments.html" class="btn btn-sky">Confirm return</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

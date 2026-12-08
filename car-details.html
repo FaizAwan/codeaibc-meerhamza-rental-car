@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Details – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html" class="active"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Car Details</h1><p>Full specification and availability.</p></div>
+        <a href="cars.html" class="btn btn-light">← Back to cars</a>
+      </div>
+
+      <section class="glass section detail-hero" style="margin-top:0;">
+        <div class="detail-img"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1000&q=80" alt="Tesla Model 3"></div>
+        <div>
+          <span class="badge ok">Available now</span>
+          <h2 style="font-size:2rem;margin:12px 0 4px;">Tesla Model 3</h2>
+          <p style="color:var(--muted);">Long Range · Electric · 2024</p>
+          <p style="margin:14px 0;font-size:1.6rem;font-weight:800;">$150 <small style="font-size:0.9rem;color:var(--muted);font-weight:500;">/ day</small></p>
+          <p style="color:var(--muted);">Premium electric sedan with autopilot, 580 km range and a minimalist cabin. Perfect for business and city trips.</p>
+          <div class="spec-list">
+            <div class="spec"><small>Plate</small><strong>RW-4821</strong></div>
+            <div class="spec"><small>Seats</small><strong>5 persons</strong></div>
+            <div class="spec"><small>Transmission</small><strong>Automatic</strong></div>
+            <div class="spec"><small>Range</small><strong>580 km</strong></div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;">
+            <a href="bookings-new.html" class="btn btn-sky">Book this car</a>
+            <a href="car-edit.html" class="btn btn-light">Edit</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid grid-2">
+        <div class="glass section">
+          <div class="section-head"><h2>Availability</h2></div>
+          <div class="timeline">
+            <div class="tl-item"><div class="tl-dot"></div><div><strong>Available today</strong><small>Ready for pickup from 9:00 AM</small></div></div>
+            <div class="tl-item"><div class="tl-dot" style="background:var(--lavender-2)"></div><div><strong>Booked 14–17 Jun</strong><small>Customer: Maya Allen</small></div></div>
+            <div class="tl-item"><div class="tl-dot" style="background:var(--warn)"></div><div><strong>Service on 22 Jun</strong><small>Routine maintenance</small></div></div>
+          </div>
+        </div>
+        <div class="glass section">
+          <div class="section-head"><h2>Rental stats</h2></div>
+          <div class="progress" style="margin-bottom:14px"><div style="width:86%"></div></div><p>Utilisation: <strong>86%</strong></p>
+          <div style="height:18px"></div>
+          <p>Total bookings: <strong>64</strong></p>
+          <p>Revenue generated: <strong>$9,600</strong></p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

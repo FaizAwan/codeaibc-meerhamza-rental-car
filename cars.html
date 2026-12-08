@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Cars – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html" class="active"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Manage Cars</h1><p>Browse, search and maintain your fleet.</p></div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <div class="search"><span>🔍</span><input placeholder="Search by name or model..."></div>
+          <a href="car-add.html" class="btn btn-sky">＋ Add new car</a>
+        </div>
+      </div>
+
+      <section class="grid grid-auto">
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=600&q=80" alt="Tesla Model 3"><div class="shadow-ellipse"></div></div>
+          <h3>Tesla Model 3</h3><div class="meta">Model 3 Long Range · Electric · 2024</div>
+          <div class="row"><span class="price">$150 <small>/day</small></span><span class="badge ok">Available</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80" alt="BMW X5"><div class="shadow-ellipse"></div></div>
+          <h3>BMW X5</h3><div class="meta">xDrive40i · SUV · 2023</div>
+          <div class="row"><span class="price">$200 <small>/day</small></span><span class="badge danger">Rented</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80" alt="Audi A4"><div class="shadow-ellipse"></div></div>
+          <h3>Audi A4</h3><div class="meta">Premium Sedan · 2024</div>
+          <div class="row"><span class="price">$130 <small>/day</small></span><span class="badge ok">Available</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80" alt="Mercedes C-Class"><div class="shadow-ellipse"></div></div>
+          <h3>Mercedes C-Class</h3><div class="meta">C300 · Sedan · 2024</div>
+          <div class="row"><span class="price">$180 <small>/day</small></span><span class="badge warn">Maintenance</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=80" alt="Porsche 911"><div class="shadow-ellipse"></div></div>
+          <h3>Porsche 911</h3><div class="meta">Carrera S · Sports · 2023</div>
+          <div class="row"><span class="price">$350 <small>/day</small></span><span class="badge ok">Available</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+        <div class="glass car-card">
+          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Range Rover"><div class="shadow-ellipse"></div></div>
+          <h3>Range Rover Sport</h3><div class="meta">HSE · SUV · 2024</div>
+          <div class="row"><span class="price">$260 <small>/day</small></span><span class="badge danger">Rented</span></div>
+          <div style="display:flex;gap:8px;">
+            <a href="car-details.html" class="btn btn-sm btn-light">Details</a>
+            <a href="car-edit.html" class="btn btn-sm btn-sky">Edit</a>
+            <a href="car-delete.html" class="btn btn-sm btn-danger">Delete</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

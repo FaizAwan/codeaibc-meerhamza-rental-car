@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Booking – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html" class="active"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Edit Booking</h1><p>Booking #BK-1042 — update dates or car.</p></div>
+        <a href="booking-details.html" class="btn btn-light">← Back to details</a>
+      </div>
+
+      <section class="glass section">
+        <form class="form-grid" action="bookings.html" method="get">
+          <div class="field"><label for="be-car">Car</label>
+            <select id="be-car"><option selected>Tesla Model 3</option><option>BMW X5</option><option>Audi A4</option></select></div>
+          <div class="field"><label for="be-status">Status</label>
+            <select id="be-status"><option selected>Active</option><option>Confirmed</option><option>Pending</option><option>Returned</option></select></div>
+          <div class="field"><label for="be-pick">Pickup date</label><input id="be-pick" type="date" value="2025-06-12"></div>
+          <div class="field"><label for="be-ret">Return date</label><input id="be-ret" type="date" value="2025-06-15"></div>
+          <div class="field full"><label for="be-notes">Notes</label><textarea id="be-notes" rows="3">Customer requested child seat.</textarea></div>
+          <div class="form-actions full">
+            <a href="booking-details.html" class="btn btn-light">Cancel</a>
+            <button type="submit" class="btn btn-sky">Save changes</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

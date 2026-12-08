@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Details – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html" class="active"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Customer Details</h1><p>Profile, verification and rental history.</p></div>
+        <a href="customers.html" class="btn btn-light">← Back to customers</a>
+      </div>
+
+      <section class="glass section detail-hero" style="margin-top:0;">
+        <div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <div class="avatar" style="width:72px;height:72px;font-size:1.4rem;">MA</div>
+            <div><h2 style="font-size:1.6rem;">Maya Allen</h2><span class="badge ok">Verified</span></div>
+          </div>
+          <div class="spec-list" style="margin-top:22px;">
+            <div class="spec"><small>Email</small><strong>maya@mail.com</strong></div>
+            <div class="spec"><small>Phone</small><strong>+1 555 0182</strong></div>
+            <div class="spec"><small>License</small><strong>DL-99231</strong></div>
+            <div class="spec"><small>Total spent</small><strong>$2,840</strong></div>
+          </div>
+        </div>
+        <div>
+          <div class="section-head"><h2>Activity</h2></div>
+          <div class="timeline">
+            <div class="tl-item"><div class="tl-dot"></div><div><strong>Booked Tesla Model 3</strong><small>12 Jun 2025 · 3 days</small></div></div>
+            <div class="tl-item"><div class="tl-dot" style="background:var(--lavender-2)"></div><div><strong>Returned BMW X5</strong><small>02 Jun 2025 · on time</small></div></div>
+            <div class="tl-item"><div class="tl-dot" style="background:var(--ok)"></div><div><strong>Identity verified</strong><small>20 Jan 2025</small></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

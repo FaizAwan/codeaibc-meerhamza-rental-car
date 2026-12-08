@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings – RentWheels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <span class="brand-name">Rent<span>Wheels</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
+        <div class="nav-label">System</div>
+        <a href="settings.html" class="active"><span class="ico">⚙</span> Settings</a>
+        <a href="login.html" class="logout"><span class="ico">⏻</span> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="page-title"><h1>Settings</h1><p>Company profile, rental rules and preferences.</p></div>
+        <a href="dashboard.html" class="btn btn-light">← Dashboard</a>
+      </div>
+
+      <section class="grid grid-2" style="margin-top:0;">
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Company profile</h2></div>
+          <form>
+            <div class="field"><label for="s-name">Company name</label><input id="s-name" value="RentWheels Ltd."></div>
+            <div class="field"><label for="s-email">Support email</label><input id="s-email" value="support@rentwheels.com"></div>
+            <div class="field"><label for="s-phone">Phone</label><input id="s-phone" value="+1 555 0100"></div>
+            <div class="field"><label for="s-cur">Currency</label><select id="s-cur"><option selected>USD ($)</option><option>EUR (€)</option><option>GBP (£)</option></select></div>
+            <div class="form-actions"><button type="button" class="btn btn-sky">Save profile</button></div>
+          </form>
+        </div>
+
+        <div class="glass section" style="margin-top:0;">
+          <div class="section-head"><h2>Rental rules</h2></div>
+          <div class="field"><label for="s-late">Late fee per hour ($)</label><input id="s-late" type="number" value="10"></div>
+          <div class="field"><label for="s-min">Minimum rental days</label><input id="s-min" type="number" value="1"></div>
+          <div class="field"><label for="s-dep">Security deposit ($)</label><input id="s-dep" type="number" value="300"></div>
+          <div class="row-between"><label class="check"><input type="checkbox" checked> Require driving license photo</label></div>
+          <div class="row-between"><label class="check"><input type="checkbox" checked> Send email receipts</label></div>
+          <div class="form-actions"><button type="button" class="btn btn-sky">Save rules</button></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,2 +1,5 @@
-# codeaibc-meerhamza-rental-car
-rental car by meer
+# rental car
+
+Built by **meer** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/meerhamza/rental-car/
