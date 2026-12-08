@@ -9,41 +9,67 @@
 <body>
   <div class="orb one"></div>
   <div class="orb two"></div>
+  <div class="orb three"></div>
+  <div class="bg-shapes" aria-hidden="true">
+    <div class="shape s1"></div>
+    <div class="shape s2"></div>
+    <div class="shape s3"></div>
+    <div class="shape s4"></div>
+  </div>
 
   <div class="app">
     <aside class="sidebar">
       <div class="brand">
-        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
+        <div class="brand-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#232530" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/></svg></div>
         <span class="brand-name">Rent<span>Wheels</span></span>
       </div>
       <nav class="nav">
         <div class="nav-label">Main</div>
-        <a href="dashboard.html" class="active"><span class="ico">◧</span> <span>Dashboard</span></a>
-        <a href="cars.html"><span class="ico">🚘</span> <span>Manage Cars</span></a>
-        <a href="car-categories.html"><span class="ico">◈</span> <span>Car Categories</span></a>
-        <a href="customers.html"><span class="ico">👥</span> <span>Customers</span></a>
-        <a href="bookings.html"><span class="ico">📅</span> <span>Bookings</span></a>
-        <a href="payments.html"><span class="ico">💳</span> <span>Payments</span></a>
-        <a href="returns.html"><span class="ico">↩</span> <span>Rental Returns</span></a>
-        <a href="reports.html"><span class="ico">📊</span> <span>Reports</span></a>
+        <a href="index.html" class="active"><span class="ico">◧</span> Dashboard</a>
+        <a href="cars.html"><span class="ico">🚘</span> Manage Cars</a>
+        <a href="car-categories.html"><span class="ico">◈</span> Car Categories</a>
+        <a href="customers.html"><span class="ico">👥</span> Customers</a>
+        <a href="bookings.html"><span class="ico">📅</span> Bookings</a>
+        <a href="payments.html"><span class="ico">💳</span> Payments</a>
+        <a href="returns.html"><span class="ico">↩</span> Rental Returns</a>
+        <a href="reports.html"><span class="ico">📊</span> Reports</a>
         <div class="nav-label">System</div>
-        <a href="settings.html"><span class="ico">⚙</span> <span>Settings</span></a>
-        <a href="login.html" class="logout"><span class="ico">⏻</span> <span>Logout</span></a>
+        <a href="settings.html"><span class="ico">⚙</span> Settings</a>
+        <a href="index.html" class="logout"><span class="ico">⏻</span> Logout</a>
       </nav>
     </aside>
 
     <main class="main">
-      <div class="topbar">
-        <div class="page-title">
-          <h1>Good morning, Ava 👋</h1>
-          <p>Here's what's happening with your fleet today.</p>
-        </div>
-        <div style="display:flex;gap:14px;align-items:center;">
-          <div class="search"><span>🔍</span><input placeholder="Search anything..."></div>
+      <header class="dash-top">
+        <div class="page-title"><h1 style="font-size:1.5rem;">Welcome to RentWheels</h1><p>Your premium fleet at a glance.</p></div>
+        <div class="actions">
+          <div class="search"><span>🔍</span><input placeholder="Search cars, customers, bookings..."></div>
           <div class="bell" title="Notifications"><span class="bell-icon">🔔</span><span class="dot"></span></div>
-          <div class="avatar">AV</div>
+          <div class="profile"><div class="avatar">AV</div><div><strong>Ava Vance</strong><small>Fleet Manager</small></div></div>
         </div>
-      </div>
+      </header>
+
+      <section class="glass hero d1">
+        <div>
+          <span class="eyebrow">Premium Fleet · 2025</span>
+          <h1>Welcome to <span>RentWheels</span></h1>
+          <p>Drive every booking, customer and payment with a workspace built for luxury car rental. Everything you need, beautifully in one place.</p>
+          <div class="cta">
+            <a href="cars.html" class="btn btn-sky">Explore fleet</a>
+            <a href="bookings-new.html" class="btn btn-light">＋ New booking</a>
+          </div>
+        </div>
+        <div class="hero-stage">
+          <div class="ring"></div>
+          <div class="ring r2"></div>
+          <div class="glow"></div>
+          <div class="car-large">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1100&q=80" alt="Luxury BMW SUV">
+          </div>
+          <div class="chip c1">⭐ 4.9 Customer rating</div>
+          <div class="chip c2">🚗 128 premium cars</div>
+        </div>
+      </section>
 
       <section class="grid grid-4">
         <div class="glass stat d1"><div class="icon-bubble">🚗</div><div class="label">Total Cars</div><div class="value">128</div><div class="trend">▲ 6 new this month</div></div>
@@ -54,22 +80,23 @@
         <div class="glass stat d6"><div class="icon-bubble">💰</div><div class="label">Total Revenue</div><div class="value">$86.4K</div><div class="trend">▲ 18% this month</div></div>
       </section>
 
-      <section class="grid" style="grid-template-columns: 1.6fr 1fr; margin-top:26px;">
-        <div class="glass section d2">
-          <div class="section-head"><h2>Revenue overview</h2><span class="badge lav">Last 7 days</span></div>
+      <section class="dash-row">
+        <div class="glass section d2" style="margin-top:0;">
+          <div class="card-head"><h2>Revenue analytics</h2>
+            <div class="chart-meta"><span class="c-sky">Daily</span><span class="c-lav">Weekend</span></div></div>
           <div class="bars">
             <div class="bar-col"><div class="bar" style="height:55%"></div><small>Mon</small></div>
             <div class="bar-col"><div class="bar lav" style="height:72%"></div><small>Tue</small></div>
             <div class="bar-col"><div class="bar" style="height:48%"></div><small>Wed</small></div>
-            <div class="bar-col"><div class="bar lav" style="height:88%"></div><small>Thu</small></div>
+            <div class="bar-col"><div class="bar navy" style="height:88%"></div><small>Thu</small></div>
             <div class="bar-col"><div class="bar" style="height:64%"></div><small>Fri</small></div>
             <div class="bar-col"><div class="bar lav" style="height:95%"></div><small>Sat</small></div>
-            <div class="bar-col"><div class="bar" style="height:78%"></div><small>Sun</small></div>
+            <div class="bar-col"><div class="bar navy" style="height:78%"></div><small>Sun</small></div>
           </div>
         </div>
 
-        <div class="glass section d3">
-          <div class="section-head"><h2>Car availability</h2></div>
+        <div class="glass section d3" style="margin-top:0;">
+          <div class="card-head"><h2>Vehicle availability</h2></div>
           <div class="donut"><div class="donut-inner"><div><strong>128</strong><small>Total fleet</small></div></div></div>
           <div class="legend">
             <div><span style="background:var(--sky-deep)"></span>Available — 58%</div>
@@ -80,9 +107,9 @@
       </section>
 
       <section class="glass section d4">
-        <div class="section-head"><h2>Recent bookings</h2><a href="bookings.html" class="btn btn-sm">View all</a></div>
+        <div class="card-head"><h2>Recent bookings</h2><a href="bookings.html" class="link-more">View all →</a></div>
         <div class="table-wrap">
-          <table>
+          <table class="recent">
             <thead><tr><th>Customer</th><th>Car</th><th>Pickup</th><th>Days</th><th>Amount</th><th>Status</th></tr></thead>
             <tbody>
               <tr><td><div class="user-cell"><div class="mini-avatar">MA</div>Maya Allen</div></td><td>Tesla Model 3</td><td>12 Jun 2025</td><td>3</td><td>$450</td><td><span class="badge ok">Active</span></td></tr>
@@ -94,31 +121,48 @@
         </div>
       </section>
 
-      <section class="grid grid-3" style="margin-top:26px;">
-        <div class="glass car-card d1">
-          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=600&q=80" alt="Tesla"><span class="overlay-tag">View details →</span><div class="shadow-ellipse"></div></div>
-          <h3>Tesla Model 3</h3><div class="meta">Electric · 2024</div>
-          <div class="row"><span class="price">$150 <small>/day</small></span><span class="badge ok">Popular</span></div>
-        </div>
-        <div class="glass car-card d2">
-          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80" alt="BMW"><span class="overlay-tag">View details →</span><div class="shadow-ellipse"></div></div>
-          <h3>BMW X5</h3><div class="meta">SUV · 2023</div>
-          <div class="row"><span class="price">$200 <small>/day</small></span><span class="badge info">Top rated</span></div>
-        </div>
-        <div class="glass car-card d3">
-          <div class="car-img-wrap"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80" alt="Audi"><span class="overlay-tag">View details →</span><div class="shadow-ellipse"></div></div>
-          <h3>Audi A4</h3><div class="meta">Sedan · 2024</div>
-          <div class="row"><span class="price">$130 <small>/day</small></span><span class="badge lav">Trending</span></div>
+      <section class="glass section d5">
+        <div class="card-head"><h2>Popular cars</h2><a href="cars.html" class="link-more">Browse fleet →</a></div>
+        <div class="pop-list">
+          <div class="pop-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=600&q=80" alt="Tesla Model 3"></div>
+            <h4>Tesla Model 3</h4><small>Electric · 2024</small>
+            <div class="row"><span class="price">$150 <small>/day</small></span><span class="badge ok">Popular</span></div>
+          </div>
+          <div class="pop-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=80" alt="Luxury sedan"></div>
+            <h4>BMW X5</h4><small>SUV · 2023</small>
+            <div class="row"><span class="price">$200 <small>/day</small></span><span class="badge info">Top rated</span></div>
+          </div>
+          <div class="pop-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80" alt="Audi A4"></div>
+            <h4>Audi A4</h4><small>Sedan · 2024</small>
+            <div class="row"><span class="price">$130 <small>/day</small></span><span class="badge lav">Trending</span></div>
+          </div>
         </div>
       </section>
 
-      <section class="glass section d5">
-        <div class="section-head"><h2>Popular cars</h2></div>
-        <div class="grid grid-2">
-          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Tesla Model 3</span><strong>86%</strong></div><div class="progress"><div style="width:86%"></div></div></div>
-          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>BMW X5</span><strong>72%</strong></div><div class="progress"><div style="width:72%"></div></div></div>
-          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Audi A4</span><strong>64%</strong></div><div class="progress"><div style="width:64%"></div></div></div>
-          <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Mercedes C-Class</span><strong>51%</strong></div><div class="progress"><div style="width:51%"></div></div></div>
+      <section class="dash-row">
+        <div class="glass section d6" style="margin-top:0;">
+          <div class="card-head"><h2>Car availability overview</h2><span class="badge lav">Live</span></div>
+          <div class="avail-item"><div class="top"><span>Sedan</span><strong>42 / 60</strong></div><div class="progress"><div style="width:70%"></div></div></div>
+          <div class="avail-item"><div class="top"><span>SUV</span><strong>21 / 34</strong></div><div class="progress"><div style="width:62%"></div></div></div>
+          <div class="avail-item"><div class="top"><span>Sports</span><strong>4 / 12</strong></div><div class="progress"><div style="width:33%"></div></div></div>
+          <div class="avail-item"><div class="top"><span>Electric</span><strong>7 / 26</strong></div><div class="progress"><div style="width:27%"></div></div></div>
+        </div>
+
+        <div class="glass section d7" style="margin-top:0;">
+          <div class="card-head"><h2>Revenue summary</h2><span class="badge ok">+18%</span></div>
+          <div class="bars" style="height:150px;">
+            <div class="bar-col"><div class="bar" style="height:50%"></div><small>Apr</small></div>
+            <div class="bar-col"><div class="bar lav" style="height:66%"></div><small>May</small></div>
+            <div class="bar-col"><div class="bar navy" style="height:92%"></div><small>Jun</small></div>
+          </div>
+          <div class="mini-stats">
+            <div><strong>$86.4K</strong><small>This month</small></div>
+            <div><strong>$3.2K</strong><small>Avg / day</small></div>
+            <div><strong>41</strong><small>Active</small></div>
+          </div>
         </div>
       </section>
     </main>
